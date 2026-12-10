@@ -21,9 +21,9 @@ System.Security.VerificationException: Method Il2CppInterop.Runtime.InteropTypes
 
 ## Как скачать и установить
 
-### 1. Установка MelonLoader
-1. Скачай установщик **MelonLoader** с [официального сайта](https://melonwiki.xyz/#/) или [GitHub Releases](https://github.com/LavaGang/MelonLoader/releases) (нужна версия `0.7.4` или выше).
-2. Запусти установщик, выбери исполняемый файл игры (`Data Center.exe`) и нажми **Install**.
+### 1. Установка MelonLoader 0.7.4 (CI-сборка)
+1. Перейди в [GitHub Actions MelonLoader](https://github.com/LavaGang/MelonLoader/actions/workflows/build.yml) (нужно быть залогиненным на GitHub, чтобы скачивать артефакты) и открой последний успешный билд `0.7.4-ci...` (или [прямую ссылку на артефакт](https://github.com/LavaGang/MelonLoader/actions/runs/48051060900/artifacts/16163901886)).
+2. Скачай архив `MelonLoader.Windows.x64.CI.Release` и распакуй его содержимое в корневую папку игры (`Data Center/`).
 3. Запусти игру один раз и дождись главного меню, затем закрой её - MelonLoader автоматически сгенерирует нужные папки `Mods/`, `UserData/` и `Il2CppAssemblies/` (`Il2CppInterop`).
 
 ### 2. Установка мода
